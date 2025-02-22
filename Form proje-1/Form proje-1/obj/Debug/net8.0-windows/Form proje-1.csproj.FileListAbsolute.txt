@@ -1,0 +1,16 @@
+C:\Users\furka\source\repos\Form proje-1\Form proje-1\bin\Debug\net8.0-windows\Form proje-1.exe
+C:\Users\furka\source\repos\Form proje-1\Form proje-1\bin\Debug\net8.0-windows\Form proje-1.deps.json
+C:\Users\furka\source\repos\Form proje-1\Form proje-1\bin\Debug\net8.0-windows\Form proje-1.runtimeconfig.json
+C:\Users\furka\source\repos\Form proje-1\Form proje-1\bin\Debug\net8.0-windows\Form proje-1.dll
+C:\Users\furka\source\repos\Form proje-1\Form proje-1\bin\Debug\net8.0-windows\Form proje-1.pdb
+C:\Users\furka\source\repos\Form proje-1\Form proje-1\obj\Debug\net8.0-windows\Form_proje_1.Form1.resources
+C:\Users\furka\source\repos\Form proje-1\Form proje-1\obj\Debug\net8.0-windows\Form proje-1.csproj.GenerateResource.cache
+C:\Users\furka\source\repos\Form proje-1\Form proje-1\obj\Debug\net8.0-windows\Form proje-1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\furka\source\repos\Form proje-1\Form proje-1\obj\Debug\net8.0-windows\Form proje-1.AssemblyInfoInputs.cache
+C:\Users\furka\source\repos\Form proje-1\Form proje-1\obj\Debug\net8.0-windows\Form proje-1.AssemblyInfo.cs
+C:\Users\furka\source\repos\Form proje-1\Form proje-1\obj\Debug\net8.0-windows\Form proje-1.csproj.CoreCompileInputs.cache
+C:\Users\furka\source\repos\Form proje-1\Form proje-1\obj\Debug\net8.0-windows\Form proje-1.dll
+C:\Users\furka\source\repos\Form proje-1\Form proje-1\obj\Debug\net8.0-windows\refint\Form proje-1.dll
+C:\Users\furka\source\repos\Form proje-1\Form proje-1\obj\Debug\net8.0-windows\Form proje-1.pdb
+C:\Users\furka\source\repos\Form proje-1\Form proje-1\obj\Debug\net8.0-windows\Form proje-1.genruntimeconfig.cache
+C:\Users\furka\source\repos\Form proje-1\Form proje-1\obj\Debug\net8.0-windows\ref\Form proje-1.dll

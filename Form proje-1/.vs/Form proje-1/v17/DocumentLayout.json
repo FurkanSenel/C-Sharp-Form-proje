@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\furka\\source\\repos\\Form proje-1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D7934F27-F6D9-4D97-8C42-C49F07F57614}|Form proje-1\\Form proje-1.csproj|c:\\users\\furka\\source\\repos\\form proje-1\\form proje-1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7934F27-F6D9-4D97-8C42-C49F07F57614}|Form proje-1\\Form proje-1.csproj|solutionrelative:form proje-1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7934F27-F6D9-4D97-8C42-C49F07F57614}|Form proje-1\\Form proje-1.csproj|c:\\users\\furka\\source\\repos\\form proje-1\\form proje-1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D7934F27-F6D9-4D97-8C42-C49F07F57614}|Form proje-1\\Form proje-1.csproj|solutionrelative:form proje-1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\furka\\source\\repos\\Form proje-1\\Form proje-1\\Form1.cs",
+              "RelativeDocumentMoniker": "Form proje-1\\Form1.cs",
+              "ToolTip": "C:\\Users\\furka\\source\\repos\\Form proje-1\\Form proje-1\\Form1.cs",
+              "RelativeToolTip": "Form proje-1\\Form1.cs",
+              "ViewState": "AQIAABoAAAAAAAAAAAAqwCAAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-07T18:25:59.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\furka\\source\\repos\\Form proje-1\\Form proje-1\\Form1.cs",
+              "RelativeDocumentMoniker": "Form proje-1\\Form1.cs",
+              "ToolTip": "C:\\Users\\furka\\source\\repos\\Form proje-1\\Form proje-1\\Form1.cs [Tasar\u0131m]",
+              "RelativeToolTip": "Form proje-1\\Form1.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-07T18:24:47.464Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
